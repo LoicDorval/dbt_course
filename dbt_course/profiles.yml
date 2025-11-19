@@ -1,0 +1,19 @@
+dbt_course:
+  outputs:
+    dev:
+      catalog: dbt_course_dev
+      host: dbc-c8f50d0e-ea5a.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/98932a1dcc4d0e8e
+      schema: default
+      threads: 1
+      token: "{{ env_var('DBT_DATABRICKS_TOKEN') }}"
+      type: databricks
+    prod:
+      catalog: dbt_course_prod
+      host: dbc-c8f50d0e-ea5a.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/98932a1dcc4d0e8e
+      schema: default
+      threads: 1
+      token: "{{ env_var('DBT_DATABRICKS_TOKEN') }}"
+      type: databricks
+  target: dev
